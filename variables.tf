@@ -11,6 +11,6 @@ variable "component"{
 }
 
 variable "security_group_ids"{
-   default = ["sg-02337868458c28931"]
+   default = ["sg-0d4786fe0930d98c4"]
 }
 
