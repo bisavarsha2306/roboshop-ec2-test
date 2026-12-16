@@ -1,6 +1,6 @@
 module "ec2" {
     #source = "../terraform-aws-instance"
-    source = "git::https://github.com/daws-92s/terraform-aws-instance.git?ref=main"
+    source = "git::https://github.com/bisavarsha2306/terraform-aws-instance.git?ref=main"
     project = var.project
     environment = var.environment
     component = var.component
